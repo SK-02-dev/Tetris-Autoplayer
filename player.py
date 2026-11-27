@@ -140,9 +140,6 @@ class RandomPlayer(Player):
         leftGap = heights[1] - heights[0]
         leftGapDanger = max(0, leftGap)
 
-
-
-        #holes = self.countHoles(after)
         bumpiness = self.getBumpiness(after)
         points = after.score - before.score
         maxHeight = max(heights)
