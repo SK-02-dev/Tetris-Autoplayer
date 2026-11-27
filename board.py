@@ -439,6 +439,7 @@ class Board(Bitmap):
             return self.falling is None or not self.falling.collides(self)
 
     def place_next_block(self):
+        assert(False)
         # The next block is now falling
         self.falling = self.next
 
@@ -644,7 +645,6 @@ class Board(Bitmap):
         board = Board(self.width, self.height, self.score,
                       self.discards_remaining, self.bombs_remaining)
         board.cells = set(self)
-        board.cellcolor = self.cellcolor.copy()
 
         # Copy the falling block, if any.
         if self.falling is not None:
